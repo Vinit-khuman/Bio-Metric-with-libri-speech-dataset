@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VBRS — Voice Biometric Recognition System</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+
+  <!-- ── Header ─────────────────────────────────────────────────────────── -->
+  <header>
+    <div class="header-left">
+      <span class="logo">🛡</span>
+      <div>
+        <h1>VBRS — Voice Biometric Recognition System</h1>
+        <span class="subtitle">◈ LIBRISPEECH · DEEP SPEAKER AUTHENTICATION · NEURAL SECURITY LAYER v2.0</span>
+      </div>
+    </div>
+    <div class="header-right">
+      <div class="status-badge">
+        <span class="status-dot" id="statusDot"></span>
+        <span id="statusText">INITIALISING</span>
+      </div>
+      <div class="model-badge" id="modelBadge">NO MODEL</div>
+    </div>
+  </header>
+
+  <!-- ── Layout ─────────────────────────────────────────────────────────── -->
+  <div class="layout">
+
+    <!-- ── Sidebar ──────────────────────────────────────────────────────── -->
+    <aside class="sidebar">
+
+      <!-- Speaker Registry -->
+      <div class="sidebar-header">
+        <h2>◈ ENROLLED SUBJECTS</h2>
+        <span class="badge" id="speakerCount">0</span>
+      </div>
+
+      <div id="speakerList" class="speaker-list">
+        <div class="empty-state">
+          <div class="empty-icon">◉</div>
+          <div>NO RECORDS FOUND</div>
+          <div class="empty-hint">// enroll a subject to begin</div>
+        </div>
+      </div>
+
+      <!-- Export / Import -->
+      <div class="sidebar-section">
+        <div class="section-label-sm">◈ DATABASE</div>
+        <div class="db-actions">
+          <a id="exportBtn" href="/api/speakers/export" download="speaker_database.json" class="db-btn">
+            ↓ EXPORT
+          </a>
+          <label class="db-btn" for="importFile">↑ IMPORT</label>
+          <input type="file" id="importFile" accept=".json" style="display:none" />
+        </div>
+      </div>
+
+      <!-- Model Selector -->
+      <div class="sidebar-section">
+        <div class="section-label-sm">◈ ACTIVE MODEL</div>
+        <select id="modelSelect" class="model-select">
+          <option value="">— loading —</option>
+        </select>
+      </div>
+
+      <!-- Threshold -->
+      <div class="threshold-control">
+        <label>◈ SIMILARITY THRESHOLD</label>
+        <div class="threshold-row">
+          <input type="range" id="thresholdSlider" min="0.40" max="0.99" step="0.01" value="0.82" />
+          <span id="thresholdValue">0.82</span>
+        </div>
+        <div class="threshold-hint">// higher value = stricter access control</div>
+      </div>
+
+    </aside>
+
+    <!-- ── Main ─────────────────────────────────────────────────────────── -->
+    <main class="main">
+
+      <div id="noModelBanner" class="warning-banner" style="display:none">
+        ⚠ SYSTEM ALERT — No trained model detected.
+        Run: <code>python main.py --model ecapa_tdnn</code> then reload this page.
+      </div>
+
+      <!-- Tabs -->
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="enroll">
+          <span class="tab-icon">⊕</span> Enroll Subject
+        </button>
+        <button class="tab-btn" data-tab="verify">
+          <span class="tab-icon">🔐</span> Verify [1:1]
+        </button>
+        <button class="tab-btn" data-tab="identify">
+          <span class="tab-icon">🔍</span> Identify [1:N]
+        </button>
+        <button class="tab-btn" data-tab="audit">
+          <span class="tab-icon">📋</span> Audit Log
+        </button>
+      </div>
+
+      <!-- ── Enroll Tab ─────────────────────────────────────────────── -->
+      <div id="tab-enroll" class="tab-content active">
+        <div class="card">
+          <div class="card-header">
+            <div class="section-label">◈ BIOMETRIC REGISTRATION PROTOCOL</div>
+            <h3>ENROLL NEW SUBJECT</h3>
+            <p class="hint">// Record up to 5 voice samples · more samples = higher accuracy · min 2 seconds each</p>
+          </div>
+
+          <div class="form-group">
+            <label>◈ SUBJECT IDENTIFIER</label>
+            <input type="text" id="enrollName" placeholder="e.g.  Alice · EMP-042 · Agent-19" autocomplete="off" />
+          </div>
+
+          <!-- Input mode toggle -->
+          <div class="input-mode-toggle">
+            <button class="mode-btn active" id="enrollMicMode" data-mode="mic">🎤 MICROPHONE</button>
+            <button class="mode-btn" id="enrollFileMode" data-mode="file">📁 FILE UPLOAD</button>
+          </div>
+
+          <!-- Microphone recorder -->
+          <div id="enrollMicPanel" class="recorder-panel">
+            <canvas id="enrollCanvas" class="waveform-canvas"></canvas>
+            <div class="recorder-controls">
+              <button id="enrollRecordBtn" class="record-btn">
+                <span class="record-dot">●</span>
+                <span class="record-label">RECORD VOICE SAMPLE</span>
+              </button>
+              <div class="timer" id="enrollTimer">00:00</div>
+            </div>
+            <div id="enrollPreview" class="audio-preview" style="display:none">
+              <audio id="enrollAudio" controls></audio>
+              <span class="preview-label">// Sample ready</span>
+            </div>
+            <button id="enrollAddSampleBtn" class="secondary-btn" style="display:none">
+              ⊕ ADD THIS SAMPLE
+            </button>
+          </div>
+
+          <!-- File upload panel -->
+          <div id="enrollFilePanel" class="file-upload-panel" style="display:none">
+            <label class="file-drop-zone" for="enrollFileInput">
+              <div class="file-drop-icon">📁</div>
+              <div class="file-drop-text">CLICK TO SELECT AUDIO FILES</div>
+              <div class="file-drop-hint">// .wav · .flac · .mp3 · select multiple for multi-sample</div>
+              <input type="file" id="enrollFileInput" accept=".wav,.flac,.mp3,.ogg" multiple />
+            </label>
+          </div>
+
+          <!-- Multi-sample chips -->
+          <div id="sampleChips" class="sample-chips" style="display:none">
+            <div class="sample-chips-label">◈ QUEUED SAMPLES <span id="sampleCount" class="badge">0</span> / 5</div>
+            <div id="sampleChipList" class="chip-list"></div>
+          </div>
+
+          <button id="enrollSubmitBtn" class="primary-btn" disabled>
+            ⊕ &nbsp; REGISTER SUBJECT
+          </button>
+          <div id="enrollResult" class="result-panel" style="display:none"></div>
+        </div>
+      </div>
+
+      <!-- ── Verify Tab ─────────────────────────────────────────────── -->
+      <div id="tab-verify" class="tab-content">
+        <div class="card">
+          <div class="card-header">
+            <div class="section-label">◈ 1-TO-1 IDENTITY AUTHENTICATION</div>
+            <h3>VERIFY CLAIMED IDENTITY</h3>
+            <p class="hint">// Select the claimed subject · record or upload a voice sample · receive access decision</p>
+          </div>
+
+          <div class="form-group">
+            <label>◈ CLAIMED SUBJECT</label>
+            <select id="verifySpeaker">
+              <option value="">— SELECT ENROLLED SUBJECT —</option>
+            </select>
+          </div>
+
+          <!-- Input mode toggle -->
+          <div class="input-mode-toggle">
+            <button class="mode-btn active" id="verifyMicMode" data-mode="mic">🎤 MICROPHONE</button>
+            <button class="mode-btn" id="verifyFileMode" data-mode="file">📁 FILE UPLOAD</button>
+          </div>
+
+          <div id="verifyMicPanel" class="recorder-panel">
+            <canvas id="verifyCanvas" class="waveform-canvas"></canvas>
+            <div class="recorder-controls">
+              <button id="verifyRecordBtn" class="record-btn">
+                <span class="record-dot">●</span>
+                <span class="record-label">RECORD VOICE SAMPLE</span>
+              </button>
+              <div class="timer" id="verifyTimer">00:00</div>
+            </div>
+            <div id="verifyPreview" class="audio-preview" style="display:none">
+              <audio id="verifyAudio" controls></audio>
+              <span class="preview-label">// Sample acquired</span>
+            </div>
+          </div>
+
+          <div id="verifyFilePanel" class="file-upload-panel" style="display:none">
+            <label class="file-drop-zone" for="verifyFileInput">
+              <div class="file-drop-icon">📁</div>
+              <div class="file-drop-text">CLICK TO SELECT AUDIO FILE</div>
+              <div class="file-drop-hint">// .wav · .flac · .mp3</div>
+              <input type="file" id="verifyFileInput" accept=".wav,.flac,.mp3,.ogg" />
+            </label>
+            <div id="verifyFilePreview" class="file-selected-name" style="display:none"></div>
+          </div>
+
+          <button id="verifySubmitBtn" class="primary-btn" disabled>
+            🔐 &nbsp; RUN VERIFICATION
+          </button>
+          <div id="verifyResult" class="result-panel" style="display:none"></div>
+        </div>
+      </div>
+
+      <!-- ── Identify Tab ───────────────────────────────────────────── -->
+      <div id="tab-identify" class="tab-content">
+        <div class="card">
+          <div class="card-header">
+            <div class="section-label">◈ 1-TO-N SPEAKER SEARCH</div>
+            <h3>IDENTIFY UNKNOWN SUBJECT</h3>
+            <p class="hint">// Record or upload a voice sample — system scans full registry and ranks all candidates</p>
+          </div>
+
+          <!-- Input mode toggle -->
+          <div class="input-mode-toggle">
+            <button class="mode-btn active" id="identifyMicMode" data-mode="mic">🎤 MICROPHONE</button>
+            <button class="mode-btn" id="identifyFileMode" data-mode="file">📁 FILE UPLOAD</button>
+          </div>
+
+          <div id="identifyMicPanel" class="recorder-panel">
+            <canvas id="identifyCanvas" class="waveform-canvas"></canvas>
+            <div class="recorder-controls">
+              <button id="identifyRecordBtn" class="record-btn">
+                <span class="record-dot">●</span>
+                <span class="record-label">RECORD VOICE SAMPLE</span>
+              </button>
+              <div class="timer" id="identifyTimer">00:00</div>
+            </div>
+            <div id="identifyPreview" class="audio-preview" style="display:none">
+              <audio id="identifyAudio" controls></audio>
+              <span class="preview-label">// Sample acquired</span>
+            </div>
+          </div>
+
+          <div id="identifyFilePanel" class="file-upload-panel" style="display:none">
+            <label class="file-drop-zone" for="identifyFileInput">
+              <div class="file-drop-icon">📁</div>
+              <div class="file-drop-text">CLICK TO SELECT AUDIO FILE</div>
+              <div class="file-drop-hint">// .wav · .flac · .mp3</div>
+              <input type="file" id="identifyFileInput" accept=".wav,.flac,.mp3,.ogg" />
+            </label>
+            <div id="identifyFilePreview" class="file-selected-name" style="display:none"></div>
+          </div>
+
+          <button id="identifySubmitBtn" class="primary-btn" disabled>
+            🔍 &nbsp; SCAN REGISTRY
+          </button>
+          <div id="identifyResult" class="result-panel" style="display:none"></div>
+        </div>
+      </div>
+
+      <!-- ── Audit Log Tab ─────────────────────────────────────────── -->
+      <div id="tab-audit" class="tab-content">
+        <div class="card">
+          <div class="card-header">
+            <div class="section-label">◈ SECURITY AUDIT TRAIL</div>
+            <h3>BIOMETRIC ACCESS LOG</h3>
+            <p class="hint">// All verification and identification attempts — persisted to results/reports/audit_log.csv</p>
+          </div>
+          <div class="audit-toolbar">
+            <button id="refreshAuditBtn" class="secondary-btn">↻ REFRESH</button>
+            <span id="auditCount" class="audit-count"></span>
+          </div>
+          <div class="audit-table-wrap">
+            <table class="audit-table" id="auditTable">
+              <thead>
+                <tr>
+                  <th>TIMESTAMP</th>
+                  <th>OPERATION</th>
+                  <th>SUBJECT</th>
+                  <th>SCORE</th>
+                  <th>DECISION</th>
+                  <th>MODE</th>
+                  <th>MODEL</th>
+                </tr>
+              </thead>
+              <tbody id="auditBody">
+                <tr><td colspan="7" class="audit-empty">// No log entries yet — run a verification or identification</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <div id="toastContainer" class="toast-container"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

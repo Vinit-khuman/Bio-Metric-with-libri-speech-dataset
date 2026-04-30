@@ -1,0 +1,43 @@
+
+============================================================
+  Training : CONFORMER
+  Params   : 6,243,835
+  Started  : 2026-04-13 16:31:42
+============================================================
+  Epoch 01/30 | Train Loss=4.1882 Acc=28.3% | Val Loss=4.2816 Acc=12.1% | 27.2s
+  Epoch 02/30 | Train Loss=2.6722 Acc=66.1% | Val Loss=3.4175 Acc=35.1% | 25.7s
+  Epoch 03/30 | Train Loss=1.8696 Acc=84.8% | Val Loss=2.8175 Acc=53.4% | 25.8s
+  Epoch 04/30 | Train Loss=1.4916 Acc=91.9% | Val Loss=2.5442 Acc=60.8% | 25.8s
+  Epoch 05/30 | Train Loss=1.3243 Acc=94.2% | Val Loss=2.5201 Acc=60.6% | 25.7s
+  Epoch 06/30 | Train Loss=1.2278 Acc=95.8% | Val Loss=2.4073 Acc=64.8% | 25.7s
+  Epoch 07/30 | Train Loss=1.1848 Acc=96.5% | Val Loss=2.3464 Acc=64.4% | 25.7s
+  Epoch 08/30 | Train Loss=1.1602 Acc=96.8% | Val Loss=2.3205 Acc=66.2% | 25.7s
+  Epoch 09/30 | Train Loss=1.1358 Acc=97.1% | Val Loss=2.2812 Acc=66.8% | 25.8s
+  Epoch 10/30 | Train Loss=1.1170 Acc=97.5% | Val Loss=2.2958 Acc=68.0% | 25.7s
+  Epoch 11/30 | Train Loss=1.1058 Acc=97.6% | Val Loss=2.2388 Acc=68.0% | 25.7s
+  Epoch 12/30 | Train Loss=1.0885 Acc=98.0% | Val Loss=2.2238 Acc=68.5% | 25.7s
+  Epoch 13/30 | Train Loss=1.0754 Acc=98.3% | Val Loss=2.1871 Acc=69.7% | 25.7s
+  Epoch 14/30 | Train Loss=1.0667 Acc=98.4% | Val Loss=2.1941 Acc=69.9% | 25.8s
+  Epoch 15/30 | Train Loss=1.0553 Acc=98.6% | Val Loss=2.1821 Acc=70.8% | 25.7s
+  Epoch 16/30 | Train Loss=1.0519 Acc=98.7% | Val Loss=2.1774 Acc=70.6% | 25.7s
+  Epoch 17/30 | Train Loss=1.0479 Acc=98.7% | Val Loss=2.1544 Acc=71.6% | 25.7s
+  Epoch 18/30 | Train Loss=1.0361 Acc=98.9% | Val Loss=2.1260 Acc=71.3% | 25.7s
+  Epoch 19/30 | Train Loss=1.0274 Acc=99.1% | Val Loss=2.1112 Acc=73.5% | 25.7s
+  Epoch 20/30 | Train Loss=1.0275 Acc=99.0% | Val Loss=2.1126 Acc=72.6% | 25.7s
+  Epoch 21/30 | Train Loss=1.0242 Acc=99.1% | Val Loss=2.1203 Acc=72.2% | 25.8s
+  Epoch 22/30 | Train Loss=1.0146 Acc=99.3% | Val Loss=2.0808 Acc=73.7% | 25.7s
+  Epoch 23/30 | Train Loss=1.0144 Acc=99.1% | Val Loss=2.0836 Acc=72.9% | 25.8s
+  Epoch 24/30 | Train Loss=1.0091 Acc=99.3% | Val Loss=2.1010 Acc=72.5% | 25.7s
+  Epoch 25/30 | Train Loss=1.0014 Acc=99.5% | Val Loss=2.0914 Acc=72.9% | 25.7s
+  Epoch 26/30 | Train Loss=1.0031 Acc=99.4% | Val Loss=2.0882 Acc=72.7% | 25.8s
+  Epoch 27/30 | Train Loss=1.0037 Acc=99.4% | Val Loss=2.0747 Acc=72.8% | 25.7s
+  Epoch 28/30 | Train Loss=0.9998 Acc=99.5% | Val Loss=2.0774 Acc=73.4% | 25.8s
+  Epoch 29/30 | Train Loss=1.0007 Acc=99.4% | Val Loss=2.0727 Acc=73.1% | 25.8s
+  Early stopping at epoch 29  (best val acc=73.7%)
+
+  Test Results — conformer
+    Accuracy  : 76.87%
+    Precision : 63.70%   Recall: 65.75%   F1: 62.25%
+    EER       : 2.29%
+    Total runtime : 00h 14m 06s
+  Finished  : 2026-04-13 16:45:49

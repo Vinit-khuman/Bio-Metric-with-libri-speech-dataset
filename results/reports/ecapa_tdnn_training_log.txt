@@ -1,0 +1,129 @@
+
+============================================================
+  Training : ECAPA_TDNN
+  Params   : 5,862,395
+  Started  : 2026-04-11 13:27:39
+============================================================
+  Epoch 01/30 | Train Loss=3.7236 Acc=42.8% | Val Loss=3.7833 Acc=29.4% | 46.7s
+  Epoch 02/30 | Train Loss=2.1995 Acc=81.1% | Val Loss=2.8204 Acc=59.0% | 14.8s
+  Epoch 03/30 | Train Loss=1.5894 Acc=92.9% | Val Loss=2.3781 Acc=67.7% | 14.8s
+  Epoch 04/30 | Train Loss=1.3300 Acc=96.0% | Val Loss=2.2076 Acc=71.9% | 14.8s
+  Epoch 05/30 | Train Loss=1.2100 Acc=97.6% | Val Loss=2.1744 Acc=73.4% | 14.8s
+  Epoch 06/30 | Train Loss=1.1562 Acc=97.9% | Val Loss=2.1451 Acc=75.0% | 14.9s
+  Epoch 07/30 | Train Loss=1.1214 Acc=98.7% | Val Loss=2.0534 Acc=76.5% | 15.2s
+  Epoch 08/30 | Train Loss=1.0997 Acc=98.9% | Val Loss=2.0698 Acc=76.4% | 15.4s
+  Epoch 09/30 | Train Loss=1.0841 Acc=98.9% | Val Loss=2.0608 Acc=75.7% | 15.3s
+  Epoch 10/30 | Train Loss=1.0750 Acc=99.0% | Val Loss=2.0003 Acc=77.6% | 15.3s
+  Epoch 11/30 | Train Loss=1.0673 Acc=99.1% | Val Loss=1.9925 Acc=77.1% | 15.3s
+  Epoch 12/30 | Train Loss=1.0636 Acc=99.1% | Val Loss=1.9315 Acc=79.7% | 15.2s
+  Epoch 13/30 | Train Loss=1.0528 Acc=99.2% | Val Loss=1.9590 Acc=79.2% | 15.3s
+  Epoch 14/30 | Train Loss=1.0406 Acc=99.5% | Val Loss=1.9400 Acc=78.2% | 15.4s
+  Epoch 15/30 | Train Loss=1.0355 Acc=99.5% | Val Loss=1.9416 Acc=79.7% | 15.4s
+  Epoch 16/30 | Train Loss=1.0308 Acc=99.5% | Val Loss=1.9816 Acc=78.3% | 15.4s
+  Epoch 17/30 | Train Loss=1.0233 Acc=99.6% | Val Loss=1.9616 Acc=79.4% | 15.3s
+  Epoch 18/30 | Train Loss=1.0179 Acc=99.7% | Val Loss=1.9119 Acc=79.8% | 15.7s
+  Epoch 19/30 | Train Loss=1.0152 Acc=99.6% | Val Loss=1.9279 Acc=80.2% | 15.6s
+  Epoch 20/30 | Train Loss=1.0085 Acc=99.7% | Val Loss=1.9197 Acc=80.9% | 15.5s
+  Epoch 21/30 | Train Loss=1.0038 Acc=99.8% | Val Loss=1.8984 Acc=80.8% | 15.1s
+  Epoch 22/30 | Train Loss=1.0031 Acc=99.8% | Val Loss=1.9001 Acc=80.7% | 15.0s
+  Epoch 23/30 | Train Loss=0.9995 Acc=99.7% | Val Loss=1.9099 Acc=80.8% | 15.0s
+  Epoch 24/30 | Train Loss=0.9952 Acc=99.8% | Val Loss=1.9168 Acc=80.2% | 15.0s
+  Epoch 25/30 | Train Loss=0.9936 Acc=99.8% | Val Loss=1.9025 Acc=81.0% | 15.2s
+  Epoch 26/30 | Train Loss=0.9934 Acc=99.8% | Val Loss=1.9105 Acc=80.7% | 15.0s
+  Epoch 27/30 | Train Loss=0.9891 Acc=99.8% | Val Loss=1.9017 Acc=81.4% | 15.0s
+  Epoch 28/30 | Train Loss=0.9897 Acc=99.8% | Val Loss=1.9090 Acc=80.9% | 15.0s
+  Epoch 29/30 | Train Loss=0.9873 Acc=99.8% | Val Loss=1.8986 Acc=81.5% | 15.2s
+  Epoch 30/30 | Train Loss=0.9886 Acc=99.9% | Val Loss=1.9128 Acc=81.0% | 15.7s
+
+  Test Results — ecapa_tdnn
+    Accuracy  : 83.72%
+    Precision : 69.54%   Recall: 70.73%   F1: 68.05%
+    EER       : 1.17%
+    Total runtime : 00h 10m 41s
+  Finished  : 2026-04-11 13:38:20
+
+============================================================
+  Training : ECAPA_TDNN
+  Params   : 5,862,395
+  Started  : 2026-04-13 10:37:40
+============================================================
+  Epoch 01/30 | Train Loss=3.7236 Acc=42.9% | Val Loss=3.8175 Acc=29.7% | 52.8s
+  Epoch 02/30 | Train Loss=2.2012 Acc=81.4% | Val Loss=2.8382 Acc=57.1% | 14.7s
+  Epoch 03/30 | Train Loss=1.5914 Acc=93.1% | Val Loss=2.3995 Acc=66.2% | 14.7s
+  Epoch 04/30 | Train Loss=1.3316 Acc=96.0% | Val Loss=2.1733 Acc=73.2% | 14.7s
+  Epoch 05/30 | Train Loss=1.2083 Acc=97.7% | Val Loss=2.1824 Acc=73.7% | 14.8s
+  Epoch 06/30 | Train Loss=1.1562 Acc=98.0% | Val Loss=2.1304 Acc=75.4% | 14.7s
+  Epoch 07/30 | Train Loss=1.1224 Acc=98.5% | Val Loss=2.0557 Acc=75.9% | 14.9s
+  Epoch 08/30 | Train Loss=1.1005 Acc=98.8% | Val Loss=2.0477 Acc=75.9% | 14.8s
+  Epoch 09/30 | Train Loss=1.0832 Acc=98.9% | Val Loss=2.0431 Acc=76.0% | 14.8s
+  Epoch 10/30 | Train Loss=1.0769 Acc=98.8% | Val Loss=2.0240 Acc=77.2% | 14.8s
+  Epoch 11/30 | Train Loss=1.0663 Acc=99.1% | Val Loss=2.0221 Acc=76.9% | 15.3s
+  Epoch 12/30 | Train Loss=1.0604 Acc=99.1% | Val Loss=1.9663 Acc=78.9% | 15.3s
+  Epoch 13/30 | Train Loss=1.0506 Acc=99.3% | Val Loss=1.9772 Acc=78.6% | 15.3s
+  Epoch 14/30 | Train Loss=1.0413 Acc=99.4% | Val Loss=1.9257 Acc=78.2% | 15.4s
+  Epoch 15/30 | Train Loss=1.0340 Acc=99.5% | Val Loss=1.9437 Acc=79.5% | 15.5s
+  Epoch 16/30 | Train Loss=1.0302 Acc=99.5% | Val Loss=2.0032 Acc=78.2% | 15.4s
+  Epoch 17/30 | Train Loss=1.0234 Acc=99.6% | Val Loss=1.9469 Acc=79.8% | 15.4s
+  Epoch 18/30 | Train Loss=1.0178 Acc=99.6% | Val Loss=1.9248 Acc=79.7% | 15.4s
+  Epoch 19/30 | Train Loss=1.0154 Acc=99.6% | Val Loss=1.9401 Acc=79.6% | 15.3s
+  Epoch 20/30 | Train Loss=1.0093 Acc=99.6% | Val Loss=1.9376 Acc=80.8% | 14.8s
+  Epoch 21/30 | Train Loss=1.0037 Acc=99.8% | Val Loss=1.9111 Acc=80.4% | 14.9s
+  Epoch 22/30 | Train Loss=1.0036 Acc=99.8% | Val Loss=1.9024 Acc=80.6% | 14.8s
+  Epoch 23/30 | Train Loss=0.9986 Acc=99.7% | Val Loss=1.9185 Acc=80.4% | 15.0s
+  Epoch 24/30 | Train Loss=0.9951 Acc=99.8% | Val Loss=1.9313 Acc=80.1% | 14.9s
+  Epoch 25/30 | Train Loss=0.9940 Acc=99.8% | Val Loss=1.9006 Acc=80.3% | 14.8s
+  Epoch 26/30 | Train Loss=0.9928 Acc=99.8% | Val Loss=1.9145 Acc=80.6% | 14.8s
+  Epoch 27/30 | Train Loss=0.9892 Acc=99.8% | Val Loss=1.9008 Acc=81.1% | 14.9s
+  Epoch 28/30 | Train Loss=0.9893 Acc=99.8% | Val Loss=1.9109 Acc=81.1% | 15.3s
+  Epoch 29/30 | Train Loss=0.9880 Acc=99.8% | Val Loss=1.8920 Acc=81.5% | 15.4s
+  Epoch 30/30 | Train Loss=0.9880 Acc=99.8% | Val Loss=1.9132 Acc=80.8% | 15.4s
+
+  Test Results — ecapa_tdnn
+    Accuracy  : 83.57%
+    Precision : 69.75%   Recall: 70.90%   F1: 67.94%
+    EER       : 1.12%
+    Total runtime : 00h 10m 12s
+  Finished  : 2026-04-13 10:47:53
+
+============================================================
+  Training : ECAPA_TDNN
+  Params   : 5,862,395
+  Started  : 2026-04-13 12:09:14
+============================================================
+  Epoch 01/30 | Train Loss=3.7232 Acc=42.6% | Val Loss=3.8011 Acc=28.9% | 44.4s
+  Epoch 02/30 | Train Loss=2.1972 Acc=81.1% | Val Loss=2.7862 Acc=58.5% | 16.0s
+  Epoch 03/30 | Train Loss=1.5913 Acc=93.0% | Val Loss=2.3986 Acc=68.5% | 16.2s
+  Epoch 04/30 | Train Loss=1.3304 Acc=96.0% | Val Loss=2.1992 Acc=72.7% | 16.2s
+  Epoch 05/30 | Train Loss=1.2108 Acc=97.7% | Val Loss=2.1579 Acc=73.5% | 16.3s
+  Epoch 06/30 | Train Loss=1.1589 Acc=97.9% | Val Loss=2.1372 Acc=74.9% | 16.4s
+  Epoch 07/30 | Train Loss=1.1221 Acc=98.6% | Val Loss=2.0864 Acc=76.4% | 16.7s
+  Epoch 08/30 | Train Loss=1.1011 Acc=98.8% | Val Loss=2.0511 Acc=77.1% | 16.6s
+  Epoch 09/30 | Train Loss=1.0832 Acc=99.0% | Val Loss=2.0805 Acc=75.5% | 16.6s
+  Epoch 10/30 | Train Loss=1.0770 Acc=98.9% | Val Loss=2.0409 Acc=76.6% | 16.6s
+  Epoch 11/30 | Train Loss=1.0690 Acc=99.1% | Val Loss=2.0216 Acc=76.3% | 16.7s
+  Epoch 12/30 | Train Loss=1.0620 Acc=99.1% | Val Loss=1.9621 Acc=78.6% | 16.8s
+  Epoch 13/30 | Train Loss=1.0514 Acc=99.2% | Val Loss=1.9844 Acc=79.0% | 16.7s
+  Epoch 14/30 | Train Loss=1.0407 Acc=99.4% | Val Loss=1.9229 Acc=78.6% | 16.7s
+  Epoch 15/30 | Train Loss=1.0361 Acc=99.4% | Val Loss=1.9526 Acc=79.0% | 16.5s
+  Epoch 16/30 | Train Loss=1.0315 Acc=99.5% | Val Loss=1.9886 Acc=78.5% | 16.6s
+  Epoch 17/30 | Train Loss=1.0220 Acc=99.6% | Val Loss=1.9547 Acc=79.6% | 16.6s
+  Epoch 18/30 | Train Loss=1.0183 Acc=99.6% | Val Loss=1.9132 Acc=79.6% | 16.6s
+  Epoch 19/30 | Train Loss=1.0150 Acc=99.7% | Val Loss=1.9271 Acc=80.5% | 16.6s
+  Epoch 20/30 | Train Loss=1.0094 Acc=99.6% | Val Loss=1.9299 Acc=80.5% | 16.6s
+  Epoch 21/30 | Train Loss=1.0029 Acc=99.7% | Val Loss=1.9030 Acc=81.0% | 15.4s
+  Epoch 22/30 | Train Loss=1.0025 Acc=99.7% | Val Loss=1.9015 Acc=80.6% | 14.9s
+  Epoch 23/30 | Train Loss=0.9988 Acc=99.7% | Val Loss=1.9139 Acc=80.5% | 14.9s
+  Epoch 24/30 | Train Loss=0.9954 Acc=99.9% | Val Loss=1.9326 Acc=80.4% | 16.3s
+  Epoch 25/30 | Train Loss=0.9934 Acc=99.8% | Val Loss=1.9045 Acc=80.6% | 16.3s
+  Epoch 26/30 | Train Loss=0.9936 Acc=99.8% | Val Loss=1.9282 Acc=80.6% | 16.5s
+  Epoch 27/30 | Train Loss=0.9893 Acc=99.8% | Val Loss=1.9163 Acc=81.1% | 16.6s
+  Epoch 28/30 | Train Loss=0.9895 Acc=99.8% | Val Loss=1.9230 Acc=80.9% | 16.6s
+  Epoch 29/30 | Train Loss=0.9879 Acc=99.8% | Val Loss=1.8993 Acc=81.5% | 16.5s
+  Epoch 30/30 | Train Loss=0.9888 Acc=99.8% | Val Loss=1.9225 Acc=81.0% | 16.6s
+
+  Test Results — ecapa_tdnn
+    Accuracy  : 84.29%
+    Precision : 70.41%   Recall: 72.58%   F1: 69.82%
+    EER       : 1.12%
+    Total runtime : 00h 11m 16s
+  Finished  : 2026-04-13 12:20:31

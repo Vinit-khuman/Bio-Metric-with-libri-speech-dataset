@@ -1,0 +1,38 @@
+# ── Virtual environment ────────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+
+# ── Python cache ───────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ── Dataset (too large for GitHub — download from openslr.org/12) ─────────────
+LibriSpeech/
+
+# ── Model checkpoints (large binary files) ────────────────────────────────────
+results/models/*.pt
+results/models/*.pth
+
+# ── IDE / OS ───────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ── Claude Code settings ───────────────────────────────────────────────────────
+.claude/
+
+# ── Large zip / binary artifacts ──────────────────────────────────────────────
+results/feature_plots.zip
+*.zip
+
+# ── Misc ───────────────────────────────────────────────────────────────────────
+*.egg-info/
+dist/
+build/
+.env

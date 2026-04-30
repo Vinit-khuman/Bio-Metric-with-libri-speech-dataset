@@ -1,0 +1,3 @@
+timestamp,operation,speaker,score,accepted,znorm_active,model
+2026-04-13 10:48:42,identify,118,0.0113,True,True,ecapa_tdnn
+2026-04-13 10:51:20,identify,87,0.8788,True,True,ecapa_tdnn

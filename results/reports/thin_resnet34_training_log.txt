@@ -1,0 +1,43 @@
+
+============================================================
+  Training : THIN_RESNET34
+  Params   : 5,449,963
+  Started  : 2026-04-13 16:45:49
+============================================================
+  Epoch 01/30 | Train Loss=4.6461 Acc=13.8% | Val Loss=4.7902 Acc=5.1% | 17.2s
+  Epoch 02/30 | Train Loss=2.8427 Acc=58.1% | Val Loss=3.5480 Acc=34.3% | 15.2s
+  Epoch 03/30 | Train Loss=1.8320 Acc=85.0% | Val Loss=2.8629 Acc=51.5% | 15.2s
+  Epoch 04/30 | Train Loss=1.4136 Acc=93.3% | Val Loss=2.6220 Acc=63.2% | 15.2s
+  Epoch 05/30 | Train Loss=1.2533 Acc=95.8% | Val Loss=2.3958 Acc=65.6% | 15.2s
+  Epoch 06/30 | Train Loss=1.1921 Acc=96.6% | Val Loss=2.4708 Acc=62.1% | 15.3s
+  Epoch 07/30 | Train Loss=1.1536 Acc=97.2% | Val Loss=2.3696 Acc=66.6% | 15.3s
+  Epoch 08/30 | Train Loss=1.1180 Acc=97.9% | Val Loss=2.2980 Acc=69.1% | 15.2s
+  Epoch 09/30 | Train Loss=1.1017 Acc=98.3% | Val Loss=2.3065 Acc=69.7% | 15.2s
+  Epoch 10/30 | Train Loss=1.0828 Acc=98.6% | Val Loss=2.2851 Acc=67.9% | 15.2s
+  Epoch 11/30 | Train Loss=1.0752 Acc=98.5% | Val Loss=2.2489 Acc=70.8% | 15.3s
+  Epoch 12/30 | Train Loss=1.0605 Acc=98.8% | Val Loss=2.3841 Acc=66.3% | 15.2s
+  Epoch 13/30 | Train Loss=1.0412 Acc=99.3% | Val Loss=2.3848 Acc=65.3% | 15.2s
+  Epoch 14/30 | Train Loss=1.0368 Acc=99.2% | Val Loss=2.2615 Acc=70.7% | 15.2s
+  Epoch 15/30 | Train Loss=1.0294 Acc=99.3% | Val Loss=2.2002 Acc=72.5% | 15.2s
+  Epoch 16/30 | Train Loss=1.0255 Acc=99.3% | Val Loss=2.2857 Acc=69.3% | 15.2s
+  Epoch 17/30 | Train Loss=1.0128 Acc=99.5% | Val Loss=2.1206 Acc=72.1% | 15.3s
+  Epoch 18/30 | Train Loss=1.0099 Acc=99.4% | Val Loss=2.2370 Acc=71.6% | 15.3s
+  Epoch 19/30 | Train Loss=1.0017 Acc=99.6% | Val Loss=2.1288 Acc=72.3% | 15.2s
+  Epoch 20/30 | Train Loss=0.9959 Acc=99.6% | Val Loss=2.1409 Acc=73.2% | 15.2s
+  Epoch 21/30 | Train Loss=0.9879 Acc=99.8% | Val Loss=2.1438 Acc=73.0% | 15.2s
+  Epoch 22/30 | Train Loss=0.9882 Acc=99.6% | Val Loss=2.1166 Acc=74.8% | 15.2s
+  Epoch 23/30 | Train Loss=0.9814 Acc=99.7% | Val Loss=2.1248 Acc=73.5% | 15.2s
+  Epoch 24/30 | Train Loss=0.9777 Acc=99.8% | Val Loss=2.1036 Acc=74.1% | 15.2s
+  Epoch 25/30 | Train Loss=0.9747 Acc=99.8% | Val Loss=2.0940 Acc=74.0% | 15.2s
+  Epoch 26/30 | Train Loss=0.9737 Acc=99.8% | Val Loss=2.1217 Acc=74.1% | 15.2s
+  Epoch 27/30 | Train Loss=0.9699 Acc=99.8% | Val Loss=2.0845 Acc=74.7% | 15.2s
+  Epoch 28/30 | Train Loss=0.9694 Acc=99.8% | Val Loss=2.1118 Acc=74.2% | 15.2s
+  Epoch 29/30 | Train Loss=0.9679 Acc=99.9% | Val Loss=2.0886 Acc=74.5% | 15.2s
+  Early stopping at epoch 29  (best val acc=74.8%)
+
+  Test Results — thin_resnet34
+    Accuracy  : 77.11%
+    Precision : 65.79%   Recall: 66.63%   F1: 63.79%
+    EER       : 2.00%
+    Total runtime : 00h 09m 02s
+  Finished  : 2026-04-13 16:54:51

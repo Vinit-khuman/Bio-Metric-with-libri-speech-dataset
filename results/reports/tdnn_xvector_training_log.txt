@@ -1,0 +1,86 @@
+
+============================================================
+  Training : TDNN_XVECTOR
+  Params   : 4,552,335
+  Started  : 2026-04-11 13:55:50
+============================================================
+  Epoch 01/30 | Train Loss=4.7123 Acc=19.8% | Val Loss=4.8945 Acc=4.3% | 9.6s
+  Epoch 02/30 | Train Loss=3.5515 Acc=46.0% | Val Loss=4.3979 Acc=14.0% | 9.4s
+  Epoch 03/30 | Train Loss=2.7945 Acc=64.2% | Val Loss=3.7919 Acc=26.3% | 9.5s
+  Epoch 04/30 | Train Loss=2.2570 Acc=77.0% | Val Loss=3.3385 Acc=43.6% | 9.6s
+  Epoch 05/30 | Train Loss=1.8779 Acc=85.4% | Val Loss=3.0748 Acc=52.7% | 9.5s
+  Epoch 06/30 | Train Loss=1.6321 Acc=90.6% | Val Loss=2.7706 Acc=59.9% | 9.5s
+  Epoch 07/30 | Train Loss=1.4583 Acc=93.9% | Val Loss=2.4868 Acc=66.1% | 9.5s
+  Epoch 08/30 | Train Loss=1.3714 Acc=94.8% | Val Loss=2.5125 Acc=66.4% | 9.6s
+  Epoch 09/30 | Train Loss=1.2918 Acc=95.8% | Val Loss=2.3740 Acc=68.7% | 9.8s
+  Epoch 10/30 | Train Loss=1.2468 Acc=96.5% | Val Loss=2.2987 Acc=68.9% | 9.8s
+  Epoch 11/30 | Train Loss=1.2145 Acc=97.0% | Val Loss=2.2297 Acc=72.8% | 9.8s
+  Epoch 12/30 | Train Loss=1.1921 Acc=97.3% | Val Loss=2.2900 Acc=71.8% | 9.8s
+  Epoch 13/30 | Train Loss=1.1648 Acc=97.9% | Val Loss=2.1740 Acc=72.4% | 9.8s
+  Epoch 14/30 | Train Loss=1.1495 Acc=98.1% | Val Loss=2.1584 Acc=74.4% | 9.8s
+  Epoch 15/30 | Train Loss=1.1370 Acc=98.1% | Val Loss=2.1015 Acc=74.0% | 9.8s
+  Epoch 16/30 | Train Loss=1.1242 Acc=98.2% | Val Loss=2.1500 Acc=74.4% | 9.9s
+  Epoch 17/30 | Train Loss=1.1152 Acc=98.5% | Val Loss=2.1265 Acc=75.1% | 9.8s
+  Epoch 18/30 | Train Loss=1.1011 Acc=98.6% | Val Loss=2.0888 Acc=75.3% | 9.9s
+  Epoch 19/30 | Train Loss=1.0949 Acc=98.6% | Val Loss=2.0550 Acc=75.9% | 9.9s
+  Epoch 20/30 | Train Loss=1.0917 Acc=98.8% | Val Loss=2.0516 Acc=76.6% | 9.8s
+  Epoch 21/30 | Train Loss=1.0775 Acc=99.0% | Val Loss=2.0546 Acc=75.9% | 10.4s
+  Epoch 22/30 | Train Loss=1.0726 Acc=99.1% | Val Loss=2.0162 Acc=77.0% | 10.0s
+  Epoch 23/30 | Train Loss=1.0669 Acc=99.2% | Val Loss=2.0013 Acc=77.0% | 9.9s
+  Epoch 24/30 | Train Loss=1.0647 Acc=99.1% | Val Loss=2.0168 Acc=76.4% | 9.9s
+  Epoch 25/30 | Train Loss=1.0592 Acc=99.1% | Val Loss=2.0320 Acc=76.5% | 9.9s
+  Epoch 26/30 | Train Loss=1.0592 Acc=99.2% | Val Loss=2.0065 Acc=76.7% | 9.9s
+  Epoch 27/30 | Train Loss=1.0519 Acc=99.3% | Val Loss=1.9935 Acc=77.5% | 10.0s
+  Epoch 28/30 | Train Loss=1.0519 Acc=99.3% | Val Loss=2.0000 Acc=77.1% | 10.3s
+  Epoch 29/30 | Train Loss=1.0491 Acc=99.4% | Val Loss=1.9930 Acc=77.2% | 10.2s
+  Epoch 30/30 | Train Loss=1.0499 Acc=99.3% | Val Loss=2.0027 Acc=76.8% | 10.0s
+
+  Test Results — tdnn_xvector
+    Accuracy  : 79.39%
+    Precision : 65.98%   Recall: 68.54%   F1: 64.76%
+    EER       : 1.48%
+    Total runtime : 00h 06m 32s
+  Finished  : 2026-04-11 14:02:22
+
+============================================================
+  Training : TDNN_XVECTOR
+  Params   : 4,552,335
+  Started  : 2026-04-13 12:37:19
+============================================================
+  Epoch 01/30 | Train Loss=4.7142 Acc=19.4% | Val Loss=4.8675 Acc=5.7% | 9.7s
+  Epoch 02/30 | Train Loss=3.5327 Acc=46.9% | Val Loss=4.3660 Acc=13.3% | 9.5s
+  Epoch 03/30 | Train Loss=2.7905 Acc=64.1% | Val Loss=3.8020 Acc=26.1% | 9.5s
+  Epoch 04/30 | Train Loss=2.2513 Acc=77.1% | Val Loss=3.3728 Acc=38.4% | 9.5s
+  Epoch 05/30 | Train Loss=1.8765 Acc=85.7% | Val Loss=2.9692 Acc=55.1% | 9.9s
+  Epoch 06/30 | Train Loss=1.6312 Acc=90.8% | Val Loss=2.6876 Acc=62.9% | 10.4s
+  Epoch 07/30 | Train Loss=1.4702 Acc=93.6% | Val Loss=2.6394 Acc=63.2% | 11.0s
+  Epoch 08/30 | Train Loss=1.3579 Acc=95.2% | Val Loss=2.4525 Acc=67.5% | 11.0s
+  Epoch 09/30 | Train Loss=1.2883 Acc=96.2% | Val Loss=2.3753 Acc=69.3% | 11.0s
+  Epoch 10/30 | Train Loss=1.2424 Acc=96.7% | Val Loss=2.3321 Acc=69.4% | 11.2s
+  Epoch 11/30 | Train Loss=1.2153 Acc=97.3% | Val Loss=2.2293 Acc=72.4% | 11.1s
+  Epoch 12/30 | Train Loss=1.1862 Acc=97.4% | Val Loss=2.2901 Acc=71.6% | 10.8s
+  Epoch 13/30 | Train Loss=1.1628 Acc=97.9% | Val Loss=2.2396 Acc=73.4% | 10.2s
+  Epoch 14/30 | Train Loss=1.1544 Acc=98.0% | Val Loss=2.1756 Acc=73.3% | 10.3s
+  Epoch 15/30 | Train Loss=1.1370 Acc=98.1% | Val Loss=2.1273 Acc=73.0% | 10.3s
+  Epoch 16/30 | Train Loss=1.1240 Acc=98.3% | Val Loss=2.1683 Acc=74.0% | 10.3s
+  Epoch 17/30 | Train Loss=1.1111 Acc=98.5% | Val Loss=2.1265 Acc=73.8% | 10.4s
+  Epoch 18/30 | Train Loss=1.1029 Acc=98.8% | Val Loss=2.0890 Acc=75.2% | 11.4s
+  Epoch 19/30 | Train Loss=1.1000 Acc=98.6% | Val Loss=2.0765 Acc=74.7% | 11.8s
+  Epoch 20/30 | Train Loss=1.0894 Acc=98.8% | Val Loss=2.0440 Acc=75.9% | 11.8s
+  Epoch 21/30 | Train Loss=1.0831 Acc=98.9% | Val Loss=2.0347 Acc=76.2% | 11.6s
+  Epoch 22/30 | Train Loss=1.0722 Acc=99.1% | Val Loss=2.0376 Acc=76.8% | 11.9s
+  Epoch 23/30 | Train Loss=1.0664 Acc=99.1% | Val Loss=2.0094 Acc=77.7% | 11.1s
+  Epoch 24/30 | Train Loss=1.0677 Acc=99.1% | Val Loss=1.9898 Acc=76.9% | 11.1s
+  Epoch 25/30 | Train Loss=1.0607 Acc=99.2% | Val Loss=2.0066 Acc=77.7% | 11.1s
+  Epoch 26/30 | Train Loss=1.0545 Acc=99.3% | Val Loss=2.0043 Acc=77.8% | 11.1s
+  Epoch 27/30 | Train Loss=1.0560 Acc=99.3% | Val Loss=2.0008 Acc=77.8% | 10.8s
+  Epoch 28/30 | Train Loss=1.0539 Acc=99.3% | Val Loss=2.0074 Acc=77.7% | 10.4s
+  Epoch 29/30 | Train Loss=1.0511 Acc=99.4% | Val Loss=1.9977 Acc=78.0% | 10.4s
+  Epoch 30/30 | Train Loss=1.0504 Acc=99.3% | Val Loss=2.0011 Acc=77.7% | 10.4s
+
+  Test Results — tdnn_xvector
+    Accuracy  : 79.64%
+    Precision : 65.52%   Recall: 67.93%   F1: 64.38%
+    EER       : 1.61%
+    Total runtime : 00h 06m 59s
+  Finished  : 2026-04-13 12:44:18
